@@ -1,0 +1,18 @@
+subsystem,quantity,value,unit,evidence_type,assumptions_or_derivation
+Vehicle mast,Assembly top with mast deployed,4.83,m above ground,Calculated geometry,3.07 m stowed top plus two 0.88 m stages. Assembly top and radio phase centre can differ.
+Relay trailer,Highest point deployed,11.325,m above ground,Model geometry,"Deployed bounds, revision 01, 2026-11-09."
+Relay trailer,Highest point in transport,2.835,m above ground,Model geometry,"Transport bounds, revision 01, 2026-11-09."
+Inter-mast backbone,Example directional path,5,km,Assumed test distance,5 GHz directional link. Terrain and clearance at both sites require validation.
+Vehicle access,Carrier frequency,3.75,GHz,Simulation input,"Private LTE/5G profile, 20 MHz analytical bandwidth."
+Vehicle access,Base and vehicle antenna heights,8 / 3,m,Simulation input,Hypothetical heights above ground. No site-specific terrain or obstructions.
+Vehicle access,Base and vehicle transmit EIRP,43 / 29,dBm,Simulation input,Open or lightly built scenario; path-loss exponent 2.4.
+Vehicle access,Base and vehicle receive gain,8 / 6,dBi,Simulation input,Noise figures 5 / 7 dB; minimum SNR -3 dB; additional losses 3 dB; outdoor terminal.
+Vehicle access,Horizontal distance with fade margin,1.97,km,Model output,10 dB margin. Uplink limited; throughput and coverage probability not measured.
+Vehicle access,Horizontal distance at the link-budget limit,5.14,km,Model output,0 dB remaining margin. No implication of a reliable 5 km service radius.
+Trailer power,Mean load at consumer bus,1.20,kW,Planning assumption,Extended radio package; 28.8 kWh delivered in 24 hours.
+Trailer power,Electrical energy from generator per litre,2.0 to 2.7,kWh/L,Planning assumption,"Range at an assumed operating point, before downstream conversion losses."
+Trailer power,Downstream delivery efficiency,0.85,fraction,Planning assumption,Generator to consumer bus including charge/storage path.
+Trailer power,Fuel allowance multiplier,1.25,ratio,Planning assumption,Apply once to base consumption; starting battery not credited twice.
+Trailer power,Fuel used for planning scenario,200,L,Planning assumption,"200 L concept tank; runtime calculation assumes 200 L usable, pending validation."
+Trailer power,Daily fuel allowance,15.69 to 21.18,L/day,Derived sensitivity,28.8 / (2.7 * 0.85) * 1.25 to 28.8 / (2.0 * 0.85) * 1.25.
+Trailer power,Planning interval between refuels,9.44 to 12.75,days,Derived sensitivity,200 divided by the unrounded daily fuel allowance. Not an observed endurance run.

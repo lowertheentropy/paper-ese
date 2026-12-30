@@ -1,0 +1,113 @@
+id,label_de,label_en,software_de,software_en,status
+tornado,Tornado,Tornado,Schadensstreifen- und Erkundungsregister,Damage corridor and reconnaissance register,proposed_not_implemented
+storm,Sturm & Orkan,Storm and windstorm,Sturmeinsatz- und Sperrungsboard,Storm incident and closure board,proposed_not_implemented
+thunderstorm,Gewitter & Blitzschlag,Thunderstorm and lightning,Blitzfolgen- und Objektmelderegister,Lightning impact and facility report register,proposed_not_implemented
+heavy-rain,Extremer Starkregen,Extreme rainfall,Starkregen- und Pumpenkoordinator,Heavy-rain and pump coordinator,proposed_not_implemented
+hail,Hagel,Hail,Hagelschaden- und Dachhilfeplanung,Hail damage and roof assistance planner,proposed_not_implemented
+downburst,Fallböen / Downburst,Downburst,Fallböen-Erkundungskarte,Downburst reconnaissance map,proposed_not_implemented
+derecho,Großflächige Gewitterböen,Widespread convective windstorm,Überregionaler Unterstützungsabgleich,Interregional mutual-aid reconciliation,proposed_not_implemented
+freezing-rain,Eisregen & Glatteis,Freezing rain and ice,Winterdienst- und Rettungswegeabgleich,Winter service and emergency access reconciler,proposed_not_implemented
+winter-storm,Schneesturm & Blizzard,Snowstorm and blizzard,Versorgung abgeschnittener Orte,Isolated-community supply tracker,proposed_not_implemented
+snow,Starker Schneefall,Heavy snowfall,Schneelast-Melde- und Prüfregister,Snow-load report and inspection register,proposed_not_implemented
+coldwave,Kältewelle,Cold wave,Wärmeraum- und Heizungsausfallregister,Warming-centre and heating-outage register,proposed_not_implemented
+heatwave,Hitzewelle,Heat wave,Hitzeschutz- und Unterstützungsboard,Heat protection and assistance board,proposed_not_implemented
+temperature-extremes,Extreme Temperaturen,Temperature extremes,Ablöse- und Belastungsplaner,Relief and workload planner,proposed_not_implemented
+drought,Dürre,Drought,Löschwasser- und Ersatzwasserlogistik,Firefighting and replacement-water logistics,proposed_not_implemented
+freeze-thaw,Frost- & Tauwechselschäden,Freeze-thaw damage,Infrastruktur-Prüfauftragsregister,Infrastructure inspection work-order register,proposed_not_implemented
+fog,Nebel,Fog,Sichtbedingte Transportverzögerungen,Visibility-related transport delay tracker,proposed_not_implemented
+whiteout,Whiteout,Whiteout,Standort- und Rückmeldekontrolle,Position and check-in monitor,proposed_not_implemented
+dust-storm,Sand- & Staubsturm,Sand and dust storm,Sicht- und Luftqualitätslage,Visibility and air-quality dashboard,proposed_not_implemented
+sun-glare,Blendung durch Sonne,Sun glare,Unfallmeldungs- und Anfahrtsabgleich,Crash report and approach reconciler,proposed_not_implemented
+flood,Hochwasser,Flood,"Pegel-, Evakuierungs- und Transportboard","Gauge, evacuation and transport board",proposed_not_implemented
+flash-flood,Sturzflut,Flash flood,Zeitkritische Wasserrettungsübersicht,Time-critical water-rescue overview,proposed_not_implemented
+coastal-flood,Küstenüberflutung,Coastal inundation,Küsten-Evakuierungsregister,Coastal evacuation register,proposed_not_implemented
+storm-surge,Sturmflut,Storm surge,Deichwachen- und Materialkoordination,Dike patrol and material coordination,proposed_not_implemented
+ice-jam-flood,Eis- & Treibgutstau,Ice and debris blockage,Gewässerhindernis- und Erkundungsboard,Waterway obstruction and reconnaissance board,proposed_not_implemented
+dam-failure,Damm- & Deichbruch,Dam or dike failure,Dammbruch-Alarmplanassistent,Dam-breach response-plan assistant,proposed_not_implemented
+meteotsunami,Wetterbedingte Flutwelle,Meteotsunami,Wasserstandsanomalie- und Sperrboard,Water-level anomaly and closure board,proposed_not_implemented
+seiche,Seiche / Beckenschwingung,Seiche,Uferzugangs- und Pegelbeobachtung,Shore access and gauge monitor,proposed_not_implemented
+earthquake,Erdbeben,Earthquake,Objekterkundungs- und Rettungsregister,Building reconnaissance and rescue register,proposed_not_implemented
+induced-seismicity,Induzierte Erdbeben,Induced seismicity,Betreiber- und Schadenchronologie,Operator and damage chronology,proposed_not_implemented
+ground-rupture,Bodenbewegung & Rissbildung,Ground movement and cracking,Leitungs- und Bodenschadenregister,Utility and ground damage register,proposed_not_implemented
+landslide,Erdrutsch,Landslide,Hangbewegungs- und Sperrflächenboard,Slope movement and exclusion-area board,proposed_not_implemented
+rockfall,Steinschlag & Felssturz,Rockfall,Steinschlag-Sperr- und Prüfaufträge,Rockfall closure and inspection tasks,proposed_not_implemented
+mudslide,Mure & Schlammstrom,Debris and mud flow,Muren-Rettungs- und Räumregister,Debris-flow rescue and clearance register,proposed_not_implemented
+postfire-debris,Muren nach Waldbränden,Post-fire debris flow,Brandflächen-Nachgefahrenmonitor,Post-fire secondary-hazard monitor,proposed_not_implemented
+avalanche,Lawine,Avalanche,Lawinen-Suchsektorenregister,Avalanche search-sector register,proposed_not_implemented
+liquefaction,Bodenverflüssigung,Liquefaction,Geotechnische Erkundungskoordination,Geotechnical reconnaissance coordinator,proposed_not_implemented
+sinkhole,Erdfall & Bodensenkung,Sinkhole and subsidence,Senkungs- und Absperrregister,Subsidence and cordon register,proposed_not_implemented
+permafrost,Tauender Permafrost in den deutschen Alpen,Thawing permafrost in the German Alps,Langfristiger Bauwerks-Prüfplaner,Long-term structural inspection planner,proposed_not_implemented
+wildfire,Wald- & Flächenbrand,Wildfire,"Abschnitts-, Wasser- und Ablöseplanung","Sector, water and relief planning",proposed_not_implemented
+pyrocumulus,Brandbedingte Wolkenbildung,Fire-induced cloud development,Brandwetter-Beobachtungsjournal,Fire-weather observation journal,proposed_not_implemented
+urban-fire,Großbrand im Siedlungsraum,Major urban fire,"Objekt-, Atemschutz- und Kräfteübersicht","Building, breathing-apparatus and unit overview",proposed_not_implemented
+industrial-smoke,Industriebrand & Rauchwolke,Industrial fire and smoke,Rauchmess- und Betroffenheitsregister,Smoke measurement and affected-area register,proposed_not_implemented
+industrial-explosion,Industrieexplosion,Industrial explosion,"Such-, Gefahrenstellen- und Übergabeboard","Search, hazard-point and handover board",proposed_not_implemented
+chemical-spill,Chemikalienaustritt,Chemical spill,Stoffdaten- und Maßnahmenreferenz,Substance data and procedure reference,proposed_not_implemented
+toxic-release,Giftstofffreisetzung,Toxic release,Messauftrag- und Expositionsregister,Sampling-task and exposure register,proposed_not_implemented
+natech,Naturereignis trifft Industrie,Natural hazard affecting industry,Kaskaden- und Betreiberabhängigkeitskarte,Cascade and operator dependency map,proposed_not_implemented
+hazmat-transport,Gefahrgut-Transportunfall,Hazardous goods transport accident,Gefahrgutdokument- und Kräfteassistent,Hazardous-goods document and resource assistant,proposed_not_implemented
+water-spill,Öl & Chemikalien im Gewässer,Oil or chemical spill in water,Gewässerproben- und Sperrlogistik,Water sampling and containment logistics,proposed_not_implemented
+soil-contamination,Bodenverunreinigung,Soil contamination,Proben- und Sanierungsauftragsregister,Sample and remediation work-order register,proposed_not_implemented
+air-pollution,Smog & Luftverschmutzung,Smog and air pollution,Luftgüte- und Einrichtungsmonitor,Air-quality and facility monitor,proposed_not_implemented
+environmental-pollution,Anhaltende Umweltbelastung,Persistent environmental pollution,Umweltfall- und Maßnahmenverfolgung,Environmental case and action tracker,proposed_not_implemented
+noise-light,Lärm- & Lichtbelastung,Noise and light pollution,Beschwerde- und Messstellenverwaltung,Complaint and measurement-site management,proposed_not_implemented
+radioactive-source,Unkontrollierte Strahlenquelle,Uncontrolled radioactive source,Strahlenquellen-Fund- und Fachkräfteboard,Radiation-source discovery and specialist board,proposed_not_implemented
+nuclear-accident,Unfall in einer Nuklearanlage,Nuclear facility accident,Amtliche Schutzmaßnahmen- und Ressourcenlage,Official protective-action and resource picture,proposed_not_implemented
+radiological-dispersal,Radioaktive Kontamination,Radioactive contamination,Kontaminationsmess- und Dekonregister,Contamination measurement and decontamination register,proposed_not_implemented
+blackout,Blackout,Blackout,"Notstrom-, Kraftstoff- und Versorgungsboard","Backup power, fuel and supply board",proposed_not_implemented
+critical-infrastructure,Ausfall kritischer Infrastruktur,Critical infrastructure outage,Abhängigkeits- und Wiederanlaufregister,Dependency and recovery register,proposed_not_implemented
+structural-collapse,Gebäude- & Bauwerkseinsturz,Structural collapse,Suchraum- und Fachberaterkoordination,Search-area and technical-adviser coordination,proposed_not_implemented
+water-supply,Trinkwasserausfall,Drinking water outage,Trinkwasserbedarfs- und Liefernachweis,Drinking-water demand and delivery ledger,proposed_not_implemented
+wastewater,Abwassersystem-Ausfall,Wastewater system outage,Abwasser-Störungs- und Pumpenlogistik,Wastewater fault and pump logistics,proposed_not_implemented
+supply-chain,Liefer- & Materialengpässe,Supply and material shortages,"Bestands-, Reservierungs- und Beschaffungsplaner","Stock, reservation and procurement planner",proposed_not_implemented
+financial-shock,Finanzielle Versorgungskrise,Financial supply crisis,Zahlungsabhängigkeits- und Ersatzprozessregister,Payment dependency and fallback-process register,proposed_not_implemented
+workforce-loss,Fachkräfteverlust,Skilled workforce loss,Qualifikations- und Besetzungsabgleich,Qualification and staffing reconciler,proposed_not_implemented
+submarine-cable,Seekabel-Ausfall,Submarine cable outage,Kommunikationspfad- und Ausfallübersicht,Communication-path and outage overview,proposed_not_implemented
+ict-outage,Kommunikationsausfall,Communications outage,Offline-Nachrichten- und Synchronisationsboard,Offline message and synchronization board,proposed_not_implemented
+warning-outage,Ausfall von Warnsystemen,Public warning system outage,Warnkanal-Abdeckungs- und Ersatzplaner,Warning-channel coverage and fallback planner,proposed_not_implemented
+cloud-outage,Cloud- & Plattformausfall,Cloud or platform outage,Lokaler Fortbetrieb- und Wiederabgleich,Local continuity and reconciliation manager,proposed_not_implemented
+cyberattack,Cyberangriff,Cyberattack,Defensive Alarmkorrelation und Vorfallakte,Defensive alert correlation and incident dossier,proposed_not_implemented
+cyber-supply-chain,Angriff über IT-Lieferketten,Software supply-chain attack,SBOM- und Release-Betroffenheitsanalyse,SBOM and release impact analyser,proposed_not_implemented
+data-breach,Datenabfluss,Data leakage,Datenzugriffs- und Abflussprüfung,Data-access and leakage review,proposed_not_implemented
+disinformation,Desinformation,Disinformation,Behauptungs- und Herkunftsregister,Claim and provenance register,proposed_not_implemented
+gnss-disruption,GNSS-Störung,GNSS disruption,Positionskonsistenz- und Navigationsstatus,Position consistency and navigation status,proposed_not_implemented
+radio-jamming,Funk- & Mobilfunkstörung,Radio and mobile interference,Funkqualitäts- und Ersatzkanalregister,Radio quality and fallback-channel register,proposed_not_implemented
+radar-interference,Radarstörung & Täuschung,Radar interference and deception,Sensorwiderspruchs- und Fachmelderegister,Sensor conflict and specialist report register,proposed_not_implemented
+drone-incident,Drohnenzwischenfall,Drone incident,Drohnenmeldungs- und Luftraumkoordination,Drone report and airspace coordination,proposed_not_implemented
+robot-failure,Fehlfunktion autonomer Systeme,Autonomous system malfunction,Robotik-Störungs- und Abschaltfreigabeakte,Robotics fault and shutdown authorization record,proposed_not_implemented
+road-accident,Schwerer Straßenverkehrsunfall,Major road traffic accident,"MANV-, Transport- und Übergaberegister","Mass-casualty, transport and handover register",proposed_not_implemented
+rail-accident,Schienenverkehrsunfall,Rail accident,Bahnbetreiber- und Rettungszugangsboard,Rail operator and rescue-access board,proposed_not_implemented
+aviation-accident,Luftfahrtunfall,Aviation accident,Suchgebiets- und Übergabeplanung,Search-area and handover planner,proposed_not_implemented
+maritime-accident,Schiffsunfall,Maritime accident,Seenotressourcen- und Aufnahmeplatzboard,Maritime rescue and reception board,proposed_not_implemented
+epidemic,Epidemie,Epidemic,Aggregierte Infektions- und Versorgungsübersicht,Aggregated infection and supply overview,proposed_not_implemented
+pandemic,Pandemie,Pandemic,"Versorgungs-, Personal- und Materialkontinuität","Care, staffing and material continuity planner",proposed_not_implemented
+foodborne,Lebensmittelbedingter Ausbruch,Foodborne outbreak,Chargen- und Fallverknüpfungsregister,Batch and case linkage register,proposed_not_implemented
+waterborne,Wasserbedingte Infektionen,Waterborne infections,Wasserproben- und Versorgungszonenabgleich,Water sample and supply-zone reconciler,proposed_not_implemented
+vectorborne,Vektorübertragene Krankheiten,Vector-borne disease,Vektormonitoring- und Fachmelderegister,Vector monitoring and specialist report register,proposed_not_implemented
+zoonosis,Zoonotische Übertragung,Zoonotic transmission,Veterinär- und Gesundheitskoordination,Veterinary and public-health coordination,proposed_not_implemented
+animal-epidemic,Tierseuche,Animal epidemic,Sperrbezirks- und Veterinärlogistik,Restriction-zone and veterinary logistics,proposed_not_implemented
+animal-incident,Tierbedingter Zwischenfall,Animal-related incident,"Tierhalter-, Fachkräfte- und Einsatzregister","Animal owner, specialist and incident register",proposed_not_implemented
+pest-infestation,Schädlings- & Parasitenbefall,Pest and parasite infestation,Befallsprüf- und Maßnahmenverwaltung,Infestation inspection and action management,proposed_not_implemented
+antimicrobial-resistance,Antimikrobielle Resistenz,Antimicrobial resistance,Hygienehinweis- und Referenzversionsdienst,Infection-control notice and reference-version service,proposed_not_implemented
+bio-lab,Biologischer Laborunfall,Biological laboratory accident,Laborereignis- und Fachstellenkoordination,Laboratory incident and specialist coordination,proposed_not_implemented
+biological-attack,Biologischer Angriff,Biological attack,Zivile Melde- und Versorgungskoordination,Civilian reporting and care coordination,proposed_not_implemented
+algal-bloom,Algenblüte,Algal bloom,Gewässerwarnungs- und Messstellenboard,Water warning and sampling-site board,proposed_not_implemented
+eutrophication,Überdüngung von Gewässern,Eutrophication,Gewässertrend- und Untersuchungsplaner,Water-quality trend and investigation planner,proposed_not_implemented
+climate-change,Klimawandel,Climate change,Kommunaler Anpassungs- und Szenarioplaner,Municipal adaptation and scenario planner,proposed_not_implemented
+biodiversity,Verlust biologischer Vielfalt,Biodiversity loss,Ökosystem- und Schutzgebietsmaßnahmenregister,Ecosystem and protected-area action register,proposed_not_implemented
+land-use,Instabilität durch Landnutzung,Land-use-related instability,Bau- und Nutzungsabhängigkeitsregister,Construction and land-use dependency register,proposed_not_implemented
+coastal-erosion,Küstenerosion,Coastal erosion,Küstenobjekt- und Rückzugsplanung,Coastal asset and retreat planner,proposed_not_implemented
+saltwater-intrusion,Salzwassereintrag,Saltwater intrusion,Trinkwasser-Proben- und Ersatzquellenplaner,Drinking-water sampling and alternative-source planner,proposed_not_implemented
+sea-level-rise,Meeresspiegelanstieg,Sea-level rise,Langfristige Infrastruktur-Expositionsanalyse,Long-term infrastructure exposure analysis,proposed_not_implemented
+marine-heatwave,Marine Hitzewelle in Nord- und Ostsee,Marine heat wave in the North and Baltic Seas,Marine Mess- und Folgeereignisübersicht,Marine measurement and secondary-event overview,proposed_not_implemented
+volcanic-ash,Vulkanasche mit Einwirkung auf Deutschland,Volcanic ash affecting Germany,Aschebelastungs- und Logistikregister,Ash impact and logistics register,proposed_not_implemented
+solar-storm,Sonnensturm,Solar storm,Weltraumwetter- und Infrastrukturmonitor,Space-weather and infrastructure monitor,proposed_not_implemented
+space-debris,Weltraumschrott,Space debris,Trümmerfund- und Behördenmelderegister,Debris discovery and authority report register,proposed_not_implemented
+crowd-crush,Gefährliches Gedränge,Dangerous crowding,Besucherfluss- und Hilfszugangsboard,Crowd flow and assistance-access board,proposed_not_implemented
+mass-fatality,Ereignis mit vielen Todesopfern,Mass-fatality incident,Geschütztes Identitäts- und Übergaberegister,Protected identity and handover register,proposed_not_implemented
+terrorism,Terroristischer Anschlag,Terrorist attack,Zivile Rettungs- und Schutzkoordination,Civilian rescue and protection coordination,proposed_not_implemented
+civil-unrest,Gewaltsame Unruhen,Violent civil unrest,Versorgungs- und Rettungszugangsübersicht,Supply and emergency-access overview,proposed_not_implemented
+armed-conflict,Bewaffneter Konflikt & Krieg,Armed conflict and war,Zivile Versorgungs- und Evakuierungslogistik,Civilian supply and evacuation logistics,proposed_not_implemented
+uxo,Blindgänger & Kampfmittel,Unexploded ordnance,Fundstellen- und Räumdienstkoordination,Discovery-site and disposal-service coordination,proposed_not_implemented
+cbrn-attack,CBRN-Angriff,CBRN attack,"Ziviles Fachkräfte-, Dekon- und Versorgungsboard","Civilian specialist, decontamination and care board",proposed_not_implemented
+psychogenic-illness,Psychogene Gruppenerkrankung,Mass psychogenic illness,Symptommeldungs- und Abklärungsregister,Symptom report and assessment register,proposed_not_implemented

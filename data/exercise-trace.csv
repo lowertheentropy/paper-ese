@@ -1,0 +1,23 @@
+event_id,elapsed_min,trace_branch,role,hazard_id,object_or_receipt,synthetic_input,expected_observation
+E01,0,main,civil protection,flood,warning-F1,flood forecast received,Keep warning distinct from a local observation.
+E02,2,main,fire brigade,flood,field-F2,brigade reports water at the exercise site,Display this time-stamped local observation and its source.
+E03,4,main,civil protection logistics,blackout,power-P1,station instrument reports mains failure,Record observed loss without assigning flood as the cause.
+E04,5,main,EMS logistics,blackout,fuel-F1,fuel reading for backup generator is due for refresh,Show reading age and request a new report from logistics.
+E05,6,main,EMS crew,workforce-loss,rost-R12,an assigned relief worker withdraws from the shift,Reopen only the affected interval; keep the reason with the personnel service.
+E06,7,main,personnel service,workforce-loss,cred-Q1,sponsor attests qualification and expiry for volunteer V2,Onboard V2 for the qualified role and record the limits of that role.
+E07,8,main,incident post,ict-outage,link-L1,external communications link unavailable,Show last acknowledged roster revision R12 and switch local drafts to pending.
+E08,9,main,fire brigade desk,workforce-loss,req-A,desk requests V2 for local relief against R12,Acknowledge request intake only; the request remains tentative.
+E09,10,main,EMS crew,workforce-loss,agree-B,V2 accepts EMS relief at the designated time and reports available,Record specific acceptance for this shift; no acceptance for the competing request.
+E10,11,main,authoritative roster service,workforce-loss,req-B,EMS staffing desk requests the same V2 and interval under its existing delegation,"Check credentials, availability, rest and coverage. Commit once as R13 if feasible."
+E11,12,main,EMS logistics,blackout,fuel-F2,logistics supplies a newer measured fuel reading,"Replace the earlier display value, retaining F1 and F2 in the evidence history."
+E12,13,main,EMS crew,workforce-loss,handover-H1,crew confirms relief handover for assignment B,Bind acknowledgment to R13 and to the confirmed assignment.
+E13,15,main,civil protection,ict-outage,link-L2,connections return; pending request A arrives at the authoritative service,Resolve actual commitment by ID and revision. Keep both request histories.
+E14,16,main,authoritative roster service,workforce-loss,ack-A/rejected,A conflicts with accepted request B for R13,Transmit explicit rejection to fire desk; flag unfilled local relief for its duty officer.
+E15,17,main,authoritative roster service,workforce-loss,ack-B/committed,B is confirmed after the original receipt was delayed,Transmit committed R13 to the EMS desk; no duplicate assignment.
+E16,18,main,incident post,workforce-loss,handover-H1,same handover acknowledgment is redelivered after reconciliation,"Deduplicate; one binding assignment, one rejection and one complete handover remain visible."
+E17,20,learning branch,software observer,ict-outage,defect-D1,inject synthetic defect: UI marks the duplicate handover as pending again,Freeze a de-identified replay and open a development case against parent P.
+E18,22,learning branch,Mastermind,ict-outage,candidate-C,select P and create candidate C for receipt handling,"Register parent, change, evaluation budget, expected improvement and known-good release."
+E19,24,learning branch,independent evaluator,ict-outage,suite-S1,"replay duplicates, missing receipts, concurrent edits and valid handovers","Compare P, C and a fixed-rule baseline; record false reopens, duplicate commitments and missed handovers."
+E20,26,release branch,release service,ict-outage,stage-C,inject qualifying test evidence for a change within pre-authorised scope,Verify immutable build and evidence; stage C for exercise use and retain P for rollback.
+E21,28,rollback branch,runtime watchdog,ict-outage,regress-G1,inject staging regression: a genuine unacknowledged handover disappears,Record the affected receipt and trigger the approved rollback.
+E22,30,rollback branch,release service,ict-outage,rollback-P,restore known-good P and reconcile the affected handover,Verify running digest and pending handover; mark C withdrawn and retain the failed candidate for research.

@@ -1,0 +1,15 @@
+scenario,quantity,value,unit,source_or_calculation
+Earlier van,Direct costs before VAT,781470,EUR,Budget dated 14 September 2026
+Earlier van,VAT,19,percent,Without recovery
+Earlier van,Contingency,15,percent,Applied to VAT-inclusive total
+Earlier van,Estimated budget,1069441.70,EUR,781470 times 1.19 times 1.15 rounded to cents
+Earlier van,High load including cooling,26.5,kW,Annual operating profile
+Earlier van,High load duration,2240,h/year,Annual operating profile
+Earlier van,Standby including cooling,6,kW,Annual operating profile
+Earlier van,Standby duration,6520,h/year,Annual operating profile
+Earlier van,Annual energy,98480,kWh/year,2240 times 26.5 plus 6520 times 6
+Regional illustration,Grid price including VAT,0.3555,EUR/kWh,Hettstedt example tariff effective 16 November 2026
+Regional illustration,On-site solar contribution,25,percent,Assumed share of annual demand
+Regional illustration,Average grid purchases with solar,6155,kWh/month,98480 times 0.75 divided by 12
+Regional illustration,Grid energy charge with solar,2188,EUR/month,6155 times 0.3555 rounded to euros
+Regional illustration,Grid energy charge without solar,2917,EUR/month,98480 times 0.3555 divided by 12 rounded to euros
